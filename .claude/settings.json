@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m pytest tests/ -v --tb=short)",
+      "Bash(wolframscript -code ':*)",
+      "Bash(gh repo:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://api.github.com)",
+      "Bash(gh auth:*)",
+      "Bash(gh api:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(find /Users/ribeirrd/Documents/GitHub/MFGLib -maxdepth 2 -name Makefile -o -name tox.ini -o -name .cursorrules -o -name *.md -type f)",
+      "Bash(wc -l /Users/ribeirrd/Documents/GitHub/MFGLib/mfglib/alg/*.py)",
+      "Read(//Users/ribeirrd/Documents/GitHub/numerics/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/ribeirrd/Documents/GitHub/numerics"
+    ]
+  }
+}
